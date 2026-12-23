@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "Xgif",
+  "version": "1.1.1",
+  "description": "__MSG_desc__",
+  "permissions": [
+    "downloads",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://video.twimg.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Xgif",
+    "default_icon": {
+      "16": "icons/16.png",
+      "24": "icons/24.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "64": "icons/64.png",
+      "128": "icons/128.png",
+      "256": "icons/256.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "24": "icons/24.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "64": "icons/64.png",
+    "128": "icons/128.png",
+    "256": "icons/256.png"
+  },
+  "default_locale": "en",
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://www.x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "media.js",
+        "content.js"
+      ]
+    }
+  ]
+}

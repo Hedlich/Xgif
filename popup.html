@@ -1,0 +1,15 @@
+<!doctype html><html class="popup-root"><meta charset="utf-8"><link rel="stylesheet" href="style.css"><title>Xgif</title>
+<body class="popup"><header><b><img src="icons/64.png" width="32" height="32" alt="">Xgif</b>
+<button id="scan" data-en="Refresh">重新扫描</button></header>
+<details><summary data-en="Export settings">导出设置</summary>
+<label><span data-en="GIF long edge">GIF 长边</span><select id="width"><option>320</option><option>480</option><option>640</option><option>960</option></select> px</label>
+<label><span data-en="Frame rate">帧率</span><select id="fps"><option>8</option><option>12</option><option>15</option><option>20</option><option>24</option></select> fps</label>
+<label><span data-en="Colors · fewer for smaller files">颜色数 · 越少压缩越强</span><select id="colors"><option>64</option><option>128</option><option>256</option></select></label>
+<label><input type="checkbox" id="hover"><span data-en="Show download on hover">显示悬浮下载按钮</span></label>
+<label><input type="checkbox" id="remember"><span data-en="Remember last 50 downloads">记录最近 50 次下载</span></label></details>
+<details><summary data-en="Local history">本地下载记录</summary><div id="history"></div><button id="clear" data-en="Clear extension history">清空插件记录</button></details>
+<p id="status" role="status"></p>
+<main></main>
+<footer id="batch" hidden><label><input type="checkbox" id="all"><span data-en="All">全选</span></label><select id="format"><option>GIF</option><option>MP4</option></select><button class="green" id="save"></button></footer>
+<template><article><label><input type="checkbox"><span></span><small></small></label><video muted loop playsinline preload="metadata" controls></video><footer><select></select><button>↓ MP4</button><button class="green">↓ GIF</button></footer></article></template>
+<script src="media.js"></script><script src="ui.js"></script><script src="popup.js"></script></body></html>
